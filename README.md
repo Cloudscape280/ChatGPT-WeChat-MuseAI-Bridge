@@ -35,6 +35,18 @@
 
 **English:** A single authorized messaging entry point is intended to coordinate multiple independent projects through the user's personal assistant, rather than create a separate bot for every coding session. Direct coding-agent bridges can already support multiple sessions; this project focuses on assistant-level coordination, selective routing, explicit consent, and progress aggregation. Multi-project orchestration and additional assistant or messaging-channel adapters are future acceptance goals, not implemented features. We make no claim of universal compatibility or fastest latency.
 
+## 愿景与开源贡献邀请 / Vision & Call for Contributors
+
+我们致力于与全球开源社区一起探索跨厂商、跨消息平台的多 Agent 协作，让用户不必为了每次协作都默认拼接多个按量计费的模型 API。优先复用用户已经合法订阅、正式授权的个人助手、工具、工作环境与上下文，以更低的增量成本协调研究、开发、审查与交付；API 仍可按需作为正式授权的补充。需要遵守各服务会员额度、地区、权限与条款，不承诺免费无限使用。
+
+我们希望吸收 [OpenAI Agents SDK](https://openai.github.io/openai-agents-python/multi_agent/)、[LangGraph](https://docs.langchain.com/oss/python/langgraph/overview)、[ACP](https://agentclientprotocol.com/get-started/introduction) 等成熟框架的任务编排、故障恢复和审查机制；也参考 [bud-relay](https://pypi.org/project/bud-relay/) 的跨助手通信实践。Claude Duet 已支持在授权范围内协调 Claude Code/Cowork，但尚未核实到对应的公开即时外部唤醒入口。Kimi Claw、MaxClaw、扣子、WorkBuddy、Gemini 等均是未来研究候选，并非已经接入的产品。项目当前最优先的是稳定、可复现、安全的基础桥接和多项目任务验收。
+
+**诚挚邀请中国及世界各地的开发者、研究者和开源爱好者共同参与维护。** 无论你擅长通信协议、Agent 编排、应用接入、性能测试、隐私安全、产品设计，还是文档和真实使用案例，都欢迎在 [Issues](https://github.com/Cloudscape280/ChatGPT-WeChat-MuseAI-Bridge/issues) 中讨论建议，或提交针对性 Pull Request。请提供可复现的测试证据、尊重上游许可和用户权限，不提交任何真实密钥、私人数据或绕过服务限制的代码。我们希望一步步打造值得长期使用和维护的开放协作项目。
+
+**English:** We warmly invite developers, researchers and open-source contributors worldwide to help build a safer, more accessible and affordable approach to authorized multi-agent collaboration. Our vision is to reuse eligible existing subscriptions and agent runtimes where supported, rather than require a separate metered model API for every agent. We welcome reproducible bug reports, interoperability adapters, security reviews, performance benchmarks, workflow examples and documentation. Please start with an issue or focused pull request. Existing subscriptions and APIs remain subject to their respective terms and usage limits; additional integrations are roadmap goals, not claims of completed compatibility.
+
+
+
 
 
 ## 下载与内容 / Download
