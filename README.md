@@ -14,6 +14,29 @@
 - 仅仅提到 ChatGPT、否定指令或表达不清时，不得自动调用；应先确认。
 - 如果需要启动 Codex、Work、发布内容或其他有实质后果的操作，仍遵循 ChatGPT 正常权限与确认流程。本项目不赋予宿主无限操作权限。
 
+## 项目定位：从远程编程到多项目协调 / Beyond one coding session
+
+已有微信远程编程桥接工具（如 [wechat-acp](https://github.com/formulahendry/wechat-acp)、[cli-in-wechat](https://github.com/sgaofen/cli-in-wechat)、[cc-weixin](https://github.com/qufei1993/cc-weixin)）能将微信消息交给 Codex CLI、Claude Code、Gemini CLI 等编程代理，在其工作目录内执行任务并回传结果。
+
+同一 ClawBot 绑定应只有一个收信消费者，避免游标竞争和重复处理；这**不等于一个微信入口只能管理一个项目**。部分桥接默认关联固定会话或目录，而具备路由能力的工具（例如 [cc-connect](https://github.com/chenhg5/cc-connect)）可以管理多个工作区。[Codex App Server](https://developers.openai.com/blog/codex-as-a-platform) 本身也支持多会话、事件和审批。常驻编程代理可能具有更低的消息延迟，不能断言所有远程编程都会经历二十多秒唤醒，也不能断言本项目最快。
+
+我们的目标是让个人 AI 助手担任协调者，而不必为每一个项目重新绑定微信：
+
+- 一个已授权的微信入口，按明确的自然语言意图选择 Muse、ChatGPT Dot 或二者。
+- 由协调助手在授权范围内识别既有项目，查看各自进度，将任务交给正确的 Work/Codex 会话并汇总结果。例如“看看翻译软件和另一个开发项目的进度”，或“继续翻译软件的测试；其他项目保持原状”。
+- 保持项目上下文、权限与文件隔离；敏感操作和实际开发派发仍由原平台确认，不能通过微信扩大权限。
+- 目前已实测 Muse 与 Dot 的文字往返；多项目开发任务的端到端派发和状态监测仍是待验收的目标，不宣称已完整实现。
+
+### 未来扩展 / Extensibility
+
+微信只是已验证的消息入口。可将消息通道、分流逻辑及助手适配器独立设计，未来研究 QQ、飞书、Slack、Telegram 等提供合适官方接口的应用，复用签名、去重、队列、明确本人授权和回执机制。每个应用仍需单独核实许可、地区、功能、文件大小及权限，不承诺所有应用均可接入。
+
+助手端也可研究 [Claude Code Channels](https://code.claude.com/docs/en/channels)、[Claude Cowork](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork) 和 [Gemini agent](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/)。Claude Code 渠道支持运行中会话，Cowork 和 Gemini 拥有各自任务能力；尚未验证这些个人助手能通过同一接口协调已有开发项目，Gemini CLI/Antigravity 等也需独立适配。只使用各平台正式支持的公开接口与本人授权，不共享账户凭据、不绕过限制。
+
+**English:** A single authorized messaging entry point is intended to coordinate multiple independent projects through the user's personal assistant, rather than create a separate bot for every coding session. Direct coding-agent bridges can already support multiple sessions; this project focuses on assistant-level coordination, selective routing, explicit consent, and progress aggregation. Multi-project orchestration and additional assistant or messaging-channel adapters are future acceptance goals, not implemented features. We make no claim of universal compatibility or fastest latency.
+
+
+
 ## 下载与内容 / Download
 
 - [完整源码 ZIP / Source preview](CloudWeChatBridge-0.1.0rc1-source.zip) — 33 个文件，两端源码、测试、部署说明、各自许可证及脱敏配置示例。
