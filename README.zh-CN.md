@@ -2,6 +2,14 @@
 
 [English](README.md) · [完整英文技术展望与路线图](VISION_AND_ROADMAP.md)
 
+## 最新离线开发候选版：v0.2.0-rc.1
+
+[下载完整候选源码](CloudWeChatBridge-0.2.0-rc.1-source.zip) · [版本说明与 SHA-256](RELEASE_NOTES_0.2.0-rc.1.md)。全新解压后的独立核验通过：124 项参考断言、52 项新增测试、Worker 回归、构建及两个离线演示。源码包含双项目共享任务状态原型、配对与投递加固，以及中英文说明。实际新账户手机投递、跨厂商真实执行与成本节省尚未验收。目前完整源码树封装在 ZIP 中，尚未在 main 逐文件展开。
+
+解压后，在具备 Python 3.11+、Node.js 24 和 Bash 的 POSIX 环境中运行 `python3 -IB examples/demo.py`、`python3 -IB examples/projects.py` 和 `python3 -IB tools/verify.py`，不需要账户或额外模型 API。欢迎通过 Issue 告诉我们安装遇到什么问题、是否有现成工具能更好地处理两个项目中只继续其中一个的场景。以下保留原参考预览和项目发展愿景。
+
+
+
 > **v0.1.0-rc.1 · 开源源码预览 / Reference pre-release**  
 > 通过一个经过本人授权的微信入口，自然语言选择 Muse AI、ChatGPT Dot 或两个助手协作。使用官方 MCP Events，不向 Muse 交付 ChatGPT 登录凭据。不是官方产品，也不是一键安装的成熟成品。
 
