@@ -1,14 +1,14 @@
 # ChatGPT-WeChat-MuseAI-Bridge | CloudWeChatBridge
 
-**A secure bridge between WeChat, Muse AI, and ChatGPT Dot, with a roadmap toward subscription-first multi-agent orchestration.**
+**A practical, owner-authorized WeChat bridge for Muse AI and ChatGPT Dot, with an exploratory roadmap for interoperable assistants.**
 
 [中文文档](README.zh-CN.md) · [Detailed vision and roadmap](VISION_AND_ROADMAP.md) · [Test report](TEST_REPORT.md)
 
-## Latest offline developer candidate: v0.2.0-rc.1
+## Latest offline developer candidate: v0.2.0-rc.2
 
-[Download complete candidate source](CloudWeChatBridge-0.2.0-rc.1-source.zip) · [Release notes and SHA-256](RELEASE_NOTES_0.2.0-rc.1.md). Independent clean-extraction verification passed: 124 reference assertions, 52 new tests, Worker regressions, build, and two offline demos. The archive includes the two-project shared-state prototype, pairing and delivery hardening, English and Chinese documentation. Live deployment, new-account phone delivery, real cross-provider execution, and measured cost savings remain unverified. The source tree is packaged in the archive, not yet expanded on main.
+[Download candidate source](CloudWeChatBridge-0.2.0-rc.2-source.zip) · [Release notes and SHA-256](RELEASE_NOTES_0.2.0-rc.2.md). Independent clean-extraction verification passed: 124 reference assertions, 86 additional Python tests, Worker regressions, build, and offline demos. This candidate strengthens pairing revocation, stale-worker invalidation, historical delivery isolation and explicit authorization for existing transcript text. The optional shared-state prototype was tested in 48 isolated Git runs with deterministic executors, not external models. The source tree is packaged in the archive, not yet expanded on main. Live installation on another account, phone delivery, attachments, real cross-provider execution and cost savings remain unverified.
 
-The remainder of this README describes the original reference preview and the project vision.
+The project's immediate focus is the personal WeChat-to-Dot text bridge and reducing controllable latency. The broader roadmap is experimental. The historical live latency samples below are separate from this offline candidate.
 
 
 
@@ -61,7 +61,7 @@ The two reference components are under `muse/` and `dot/` inside the source arch
 | Independent clean install on another account | Not yet verified |
 | Full host integration, attachments, multi-project execution, enterprise security audit | Not yet verified or completed |
 
-These are specific samples, not a speed guarantee or an industry-wide comparative benchmark. The stricter owner/intent safeguards in the public reference source were not deployed automatically to the existing private runtime. The source archive is a reference preview; a browsable source tree and a repeatable independent install are planned.
+These are specific samples measured after Muse had already received the WeChat message; pre-receipt polling is excluded. They are not a speed guarantee or an industry-wide comparative benchmark. The stricter owner/intent safeguards in the public reference source were not deployed automatically to the existing private runtime. The source archive is a reference preview; a browsable source tree and a repeatable independent install are planned.
 
 ## 5. Prerequisites and setup (developer preview)
 
