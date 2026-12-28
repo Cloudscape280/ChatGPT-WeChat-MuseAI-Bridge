@@ -4,6 +4,14 @@
 
 [中文文档](README.zh-CN.md) · [Detailed vision and roadmap](VISION_AND_ROADMAP.md) · [Test report](TEST_REPORT.md)
 
+## Latest offline developer candidate: v0.2.0-rc.1
+
+[Download complete candidate source](CloudWeChatBridge-0.2.0-rc.1-source.zip) · [Release notes and SHA-256](RELEASE_NOTES_0.2.0-rc.1.md). Independent clean-extraction verification passed: 124 reference assertions, 52 new tests, Worker regressions, build, and two offline demos. The archive includes the two-project shared-state prototype, pairing and delivery hardening, English and Chinese documentation. Live deployment, new-account phone delivery, real cross-provider execution, and measured cost savings remain unverified. The source tree is packaged in the archive, not yet expanded on main.
+
+The remainder of this README describes the original reference preview and the project vision.
+
+
+
 > **v0.1.0-rc.1 — reference source preview.** The current implementation demonstrates an owner-authorized Muse–Dot text round trip. The broader multi-agent orchestration, shared project state, other assistants and messaging channels, and enterprise deployment described in the roadmap are not completed features. This is an independent open-source project, not an official OpenAI, Tencent, or Muse product.
 
 ## 1. Background: what problem are we solving?
